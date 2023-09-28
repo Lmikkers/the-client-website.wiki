@@ -33,6 +33,17 @@ Voor ik begon met schetsen had ik eerst een paar belangrijke puntjes op papier g
 
 ### 8 LoFi schetsen:
 
+<img width="300" alt="wireframeLoFi-3" src="https://github.com/Lmikkers/the-client-website/assets/94455811/d8a6f56c-61d0-48f4-8b57-024c15e345eb">
+<img width="300" alt="wireframeLoFi-4" src="https://github.com/Lmikkers/the-client-website/assets/94455811/2c8cb3ad-04de-43c0-8b96-3b224d4598ce">
+<img width="300" alt="wireframeLoFi-5" src="https://github.com/Lmikkers/the-client-website/assets/94455811/8c76e6d9-3541-45f3-aaf2-69c4d923f2b2">
+<img width="300" alt="wireframeLoFi-6" src="https://github.com/Lmikkers/the-client-website/assets/94455811/2fbea9be-d50b-455e-8e9b-ca1c69d6c56d">
+<img width="300" alt="wireframeLoFi-7" src="https://github.com/Lmikkers/the-client-website/assets/94455811/749dea00-e362-426d-9143-7476bb7a74e6">
+<img width="300" alt="wireframeLoFi-8" src="https://github.com/Lmikkers/the-client-website/assets/94455811/bc831a49-be9f-433a-836a-9c6d41df60c5">
+<img width="300" alt="wireframeLoFi-2" src="https://github.com/Lmikkers/the-client-website/assets/94455811/d1885072-e194-4d1d-a1f6-af954e6492d2">
+<img width="300" alt="wireframeLoFi-1" src="https://github.com/Lmikkers/the-client-website/assets/94455811/23bed4ee-f4bf-47ec-af53-5beffd80a3a1">
+
+
+
 ### Wireframe HiFi
 
 ### Breakdown schets
