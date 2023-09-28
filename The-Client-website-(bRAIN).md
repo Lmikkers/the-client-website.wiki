@@ -45,9 +45,12 @@ Voor ik begon met schetsen had ik eerst een paar belangrijke puntjes op papier g
 
 
 ### Wireframe HiFi
+<img width="500" src="https://github.com/Lmikkers/the-client-website/assets/94455811/4bdca1bd-adc8-4b65-bb8d-55fb1c898383">
+
 
 ### Breakdown schets
 
+<img width="500" src="https://github.com/Lmikkers/the-client-website/assets/94455811/e34e9397-6fe8-4063-89c4-1a61fe4fa3ef">
 
 
 
