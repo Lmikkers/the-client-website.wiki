@@ -1,6 +1,3 @@
-# bRAIN
-
-
 ## Debriefing
 Na het uitgekozen hebben welk project ik wilde doen, bRAiN, gingen we met onze squad een mindmap maken. 
 
