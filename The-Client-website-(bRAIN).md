@@ -27,5 +27,9 @@ De gebruiker komt naar deze pagina op het moment dat er interesse is, dit kan ee
 ## Ontwerpbeslissingen
 
 ## Schetsen
+Voor ik begon met schetsen had ik eerst een paar belangrijke puntjes op papier gezet, zoals welke menu kopjes er moeten komen en wat voor pagina het wordt (landingspagina).
+ 
+<img width="500px" src="https://github.com/Lmikkers/the-client-website/assets/94455811/9ebf7c4b-2a76-400e-b736-2d4aeeda4a09">
+
 
 ## Code voorbeelden
