@@ -31,5 +31,8 @@ Voor ik begon met schetsen had ik eerst een paar belangrijke puntjes op papier g
  
 <img width="500px" src="https://github.com/Lmikkers/the-client-website/assets/94455811/9ebf7c4b-2a76-400e-b736-2d4aeeda4a09">
 
+### 8 wireframe schetsen:
+
+
 
 ## Code voorbeelden
