@@ -59,6 +59,7 @@ Voor ik begon met schetsen had ik eerst een paar belangrijke puntjes op papier g
 - Accent kleuren gebruiken
 - Meer content (wie is de opdrachtgever)
 - Iets meer details
+- Contrast gebruiken
 - Andere pennen gebruiken, zodat iets er meer uitspringt
 
 
