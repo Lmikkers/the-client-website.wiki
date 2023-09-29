@@ -53,6 +53,12 @@ Voor ik begon met schetsen had ik eerst een paar belangrijke puntjes op papier g
 <img width="500" src="https://github.com/Lmikkers/the-client-website/assets/94455811/d8c1c749-b6a4-4f0e-9cc4-d6d683f75f40">
 
 
+## Feedback LoFi schetsen
+
+- Accent kleuren gebruiken
+- Meer content (wie is de opdrachtgever)
+- Iets meer details
+- Andere pennen gebruiken, zodat iets er meer uitspringt
 
 
 
