@@ -6,9 +6,16 @@ Na het uitgekozen hebben welk project ik wilde doen, bRAiN, gingen we met onze s
 <img width="700px" src="https://github.com/Lmikkers/the-client-website/assets/94455811/ec6455a9-7105-4019-95d1-a1941a718858">
 
 
-Na ons vooronderzoek gedaan te hebben, hadden we een debriefing met de opdrachtgever (Mees). Tijdens de debriefing was Rutger de notulist en na de debriefing gebruikte we dat om een debrief te maken. 
+Nadat we ons vooronderzoek hadden afgerond, hielden we een debrief met onze opdrachtgever, Mees. Rutger nam de notulen tijdens dit gesprek. Na afloop van het debrief gebruikten we deze notulen om een samenvattend verslag op te stellen
+
+**Zie notulen:**
+
+<img width="700px" alt="image" src="https://github.com/Lmikkers/the-client-website/assets/94455811/7fcd2e1f-e241-4854-921c-3f80f5134f12">
+
+
 
 **Debriefing:**
+
 
 <img width="400" alt="debrief-1" src="https://github.com/Lmikkers/the-client-website/assets/94455811/5d232ae1-ac10-44f5-9a6e-401a4c2545cb">
 <img width="400" alt="debrief-2" src="https://github.com/Lmikkers/the-client-website/assets/94455811/adcf0e64-3a0e-4544-b5e4-9bbcea5142ba">
