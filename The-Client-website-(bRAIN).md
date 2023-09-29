@@ -50,8 +50,7 @@ Voor ik begon met schetsen had ik eerst een paar belangrijke puntjes op papier g
 
 ### Breakdown schets
 
-<img width="500" src="https://github.com/Lmikkers/the-client-website/assets/94455811/e34e9397-6fe8-4063-89c4-1a61fe4fa3ef">
-
+<img width="500" src="https://github.com/Lmikkers/the-client-website/assets/94455811/d8c1c749-b6a4-4f0e-9cc4-d6d683f75f40">
 
 
 
