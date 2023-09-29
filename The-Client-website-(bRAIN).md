@@ -55,12 +55,14 @@ Voor ik begon met schetsen had ik eerst een paar belangrijke puntjes op papier g
 
 ## Feedback LoFi schetsen
 
-**Feedback van Suus en klasgenoten:**
+**Feedback van Suus, Berak en klasgenoten:**
 - Accent kleuren gebruiken
 - Meer content (wie is de opdrachtgever)
 - Iets meer details
 - Contrast gebruiken
 - Andere pennen gebruiken, zodat iets er meer uitspringt
+- Ipv vierkant img al tekenen wat er ongeveer moet komen
+- Groter maken, makkelijker om van groot naar klein te gaan dan andersom
 
 
 
