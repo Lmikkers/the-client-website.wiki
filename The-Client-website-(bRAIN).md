@@ -55,6 +55,7 @@ Voor ik begon met schetsen had ik eerst een paar belangrijke puntjes op papier g
 
 ## Feedback LoFi schetsen
 
+**Feedback van Suus:**
 - Accent kleuren gebruiken
 - Meer content (wie is de opdrachtgever)
 - Iets meer details
