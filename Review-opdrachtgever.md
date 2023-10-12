@@ -1,7 +1,7 @@
 ## Sprint review opdrachtgever 13-10-23
-Op locatie Spatwater, Meteorenweg 280
+> Op locatie Spatwater, Meteorenweg 280
 
-Ik heb mijn website voor b-RAIN aan Mees gepresenteerd, daarbij heb verteld hoe ver ik ben, wat ik nog wil aanpassen en de website doorlopen. Op het eind heb ik nog een paar belangrijke dingen gevraagd wat hij wilt zien op de website en wat ik kan verbeteren, onder de foto zie je de feedback.
+Eenmaal ontvangen bij het bedrijf Spatwater, is ons groepje individu gaan presenteren. Mijn presentatie verliep goed ik ging eerst de landingspagina doorlopen, daarna vertelde ik hoe ver ik ben, wat ik nog wil aanpassen en heb ik de tot nu toe responsiveness van de site laten zien. Op het eind heb ik nog een paar vragen gesteld, wat hij wilt zien op de website en wat ik kan verbeteren, onder de foto zie je de feedback.
 
 
 > Tot zover de landingspagina voor b-RAIN, aan Mees (de opdrachtgever) gepresenteerd_
