@@ -76,16 +76,16 @@ Voor ik begon met schetsen had ik eerst een paar belangrijke puntjes op papier g
 ## Code voorbeelden
 
 
-
-
 ## Sprint review opdrachtgever
 Op locatie Spatwater, Meteorenweg 280
 
-Vertellen hoe het ging 
+Ik heb mijn website voor b-RAIN aan Mees gepresenteerd, daarbij heb verteld hoe ver ik ben, wat ik nog wil aanpassen en de website doorlopen. Op het eind heb ik nog een paar belangrijke dingen gevraagd wat hij wilt zien op de website en wat ik kan verbeteren, onder de foto zie je de feedback.
+  
 
-> Dit heb ik aan Mees (de opdrachtgever) gepresenteerd_
+> Tot zover de landingspagina voor b-RAIN, aan Mees (de opdrachtgever) gepresenteerd_
 
 <img width="500" src="https://github.com/Lmikkers/the-client-website/assets/94455811/56ae2a44-e7fe-4251-95ea-f5fdcb9ceb0a">
+
 
 **Feedback van Mees:**
 - Minder tekst meer afbeeldingen en iconen
