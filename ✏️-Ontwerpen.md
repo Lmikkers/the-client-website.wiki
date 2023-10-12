@@ -37,3 +37,8 @@ Voor ik begon met schetsen had ik eerst een paar belangrijke puntjes op papier g
 - Groter maken, makkelijker om van groot naar klein te gaan dan andersom
 
 
+## Gepresenteerd ontwerp
+<img width="500" src="https://github.com/Lmikkers/the-client-website/assets/94455811/9e578f80-120c-4608-a3b8-82d9dab76fcf">
+
+##Ideeën Header slider
+Foto's erin zetten van schets slider
