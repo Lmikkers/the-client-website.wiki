@@ -45,3 +45,10 @@ Voor ik begon met schetsen had ik eerst een paar belangrijke puntjes op papier g
 Foto's erin zetten van schets slider
 
 <img width="500" alt="Scherm­afbeelding 2023-10-13 om 00 18 37" src="https://github.com/Lmikkers/the-client-website/assets/94455811/33502ea5-bc74-4d19-a14c-255209354da5">
+
+- **Feedback Mees**, meer het echte probleem en oplossing naar voren laten komen: 
+   - Probleem: laten zien wateroverlast, riool overstroomt en watervervuiling
+   - Oplossing: regen wordt opgeslagen in ton, wanneer vol melding app, legen en daardoor geen wateroverlast en efficient gebruikt van water
+
+
+**Foto's van schetsen slider komen hier**
