@@ -4,7 +4,7 @@
 Eenmaal ontvangen bij het bedrijf Spatwater, is ons groepje individu gaan presenteren. Mijn presentatie verliep goed ik ging eerst de landingspagina doorlopen, daarna vertelde ik hoe ver ik ben, wat ik nog wil aanpassen en heb ik de tot nu toe responsiveness van de site laten zien. Op het eind heb ik nog een paar vragen gesteld, wat hij wilt zien op de website en wat ik kan verbeteren, onder de foto zie je de feedback.
 
 
-> Tot zover de landingspagina voor b-RAIN, aan Mees (de opdrachtgever) gepresenteerd_
+> Tot zover de landingspagina voor b-RAIN, aan Mees (de opdrachtgever) gepresenteerd
 
 <img width="500" src="https://github.com/Lmikkers/the-client-website/assets/94455811/56ae2a44-e7fe-4251-95ea-f5fdcb9ceb0a">
 
