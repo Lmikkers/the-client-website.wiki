@@ -74,3 +74,18 @@ Voor ik begon met schetsen had ik eerst een paar belangrijke puntjes op papier g
 
 
 ## Code voorbeelden
+
+
+
+
+## Sprint review opdrachtgever
+Op locatie: Meteorenweg
+
+Vertellen hoe het ging 
+
+> Screen shot van pagina nog sturen in teams naar Mees
+Screenshot van huidige pagina tot nu toe:
+_Dit heb ik aan Mees de opdrachtgever gepresenteerd_
+
+<img width="500" src="screencapture-lmikkers-github-io-the-client-website-2023-10-12-16_47_27](https://github.com/Lmikkers/the-client-website/assets/94455811/56ae2a44-e7fe-4251-95ea-f5fdcb9ceb0a">
+
