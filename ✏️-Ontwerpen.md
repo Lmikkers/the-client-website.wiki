@@ -40,5 +40,6 @@ Voor ik begon met schetsen had ik eerst een paar belangrijke puntjes op papier g
 ## Gepresenteerd ontwerp
 <img width="500" src="https://github.com/Lmikkers/the-client-website/assets/94455811/9e578f80-120c-4608-a3b8-82d9dab76fcf">
 
-##Ideeën Header slider
+## Ideeën Header slider
+> Verschil laten zien tussen probleem nu in een figuur (water stroomt door regenpijp het riool in bij een regenbui) waarbij je slider gebruikt om de wenselijke situatie te creëren (water stroomt een (grote) regenton in voordat het in de bodem stroomt) Inspiratie op
 Foto's erin zetten van schets slider
