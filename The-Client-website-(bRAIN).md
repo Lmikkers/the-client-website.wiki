@@ -79,7 +79,7 @@ Voor ik begon met schetsen had ik eerst een paar belangrijke puntjes op papier g
 
 
 ## Sprint review opdrachtgever
-Op locatie: Meteorenweg
+Op locatie Spatwater, Meteorenweg 280
 
 Vertellen hoe het ging 
 
