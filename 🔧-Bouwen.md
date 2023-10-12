@@ -1,4 +1,7 @@
-## Voorbeeld stukje code
+## Deeltaak layout CSS
+Stukje code + uitleg en foto van het resultaat
+
+## Stuk code b-RAIN landingspagina
 
 Hieronder zie je een screenshot van een stukje van de landingspagina, daaronder zie je de code.
 
