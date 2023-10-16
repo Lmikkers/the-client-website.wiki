@@ -48,7 +48,18 @@ Ik heb mijn website voor b-RAIN aan Mees gepresenteerd, daarbij heb verteld hoe 
 <img width="500" alt="image" src="https://github.com/Lmikkers/the-client-website/assets/94455811/0aa46e3b-8b6d-40f4-a19e-f1f5259576ac">
 
 ## Hand test
+### Keyboard
 Ik heb door de website met de hand gelopen, tabs door de pagina. Het werk alleen niet soepel, omdat er een slider in zit waardoor je daar eerst doorheen moet om verder te komen. En je ziet niet gelijk dat je het selecteert want het gaat dan met de automatische slider buiten beeld.
 
 <img width="500" alt="image" src="https://github.com/Lmikkers/the-client-website/assets/94455811/9ba7293b-0dc8-4807-94f2-d5401ea0b4e1">
  
+### Screenreader
+Ik ben met de screenreader van apple (voice over) er door heen gegaan, dit zijn de volgende punten die mij opvielen:
+
+* De afbeeldingen hebben geen naam, dus zou niet weten wat voor afbeeldingen het zijn > ongeladen afbeelding krijg ik te horen, of een rare link
+* Menu heeft heel veel sub-items waardoor je veel items hoort en dat dan verwarrend wordt
+* De linkjes hebben geen goeie naam, die er bij past
+* De slider op de pagina, daardoor loopt de screenreader een beetje vast hij herhaald hem steeds waardoor je niet vanzelf naar beneden gaat,
+
+### Interactive elements en headings and landmarks
+Komt er nog
