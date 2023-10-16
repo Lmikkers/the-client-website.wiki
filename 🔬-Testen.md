@@ -35,6 +35,7 @@ Ik heb mijn website voor b-RAIN aan Mees gepresenteerd, daarbij heb verteld hoe 
 [https://www.mhclelystad.nl/](https://www.mhclelystad.nl/)
 
 ***Belangrijkste bevindingen***
+
 * De images hebben geen alt tekst
   * `<img alt="tekst over de afbeelding">`
 * De links hebben geen herkenbare naam
@@ -51,6 +52,7 @@ Ik heb mijn website voor b-RAIN aan Mees gepresenteerd, daarbij heb verteld hoe 
 
 ### Hand test
 **Keyboard**
+
 Ik heb door de website met de hand gelopen, tabs door de pagina. Het werk alleen niet soepel, omdat er een slider in zit waardoor je daar eerst doorheen moet om verder te komen. En je ziet niet gelijk dat je het selecteert want het gaat dan met de automatische slider buiten beeld.
 
 <img width="500" alt="image" src="https://github.com/Lmikkers/the-client-website/assets/94455811/9ba7293b-0dc8-4807-94f2-d5401ea0b4e1">
