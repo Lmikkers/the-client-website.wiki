@@ -34,7 +34,7 @@ Ik heb mijn website voor b-RAIN aan Mees gepresenteerd, daarbij heb verteld hoe 
 
 [https://www.mhclelystad.nl/](https://www.mhclelystad.nl/)
 
-**Belangrijkste bevindingen **
+***Belangrijkste bevindingen***
 * De images hebben geen alt tekst
   * `<img alt="tekst over de afbeelding">`
 * De links hebben geen herkenbare naam
