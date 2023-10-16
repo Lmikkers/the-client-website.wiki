@@ -28,6 +28,6 @@ Ik heb mijn website voor b-RAIN aan Mees gepresenteerd, daarbij heb verteld hoe 
 ***
 
 ## Lighthouse test
-<img width="500" alt="Scherm­afbeelding 2023-10-16 om 11 49 39" src="https://github.com/Lmikkers/the-client-website/assets/94455811/d98dcbff-fc4a-4111-a78d-0871ae3cce1c">
+<img width="750" alt="Scherm­afbeelding 2023-10-16 om 11 49 39" src="https://github.com/Lmikkers/the-client-website/assets/94455811/d98dcbff-fc4a-4111-a78d-0871ae3cce1c">
 
 [https://www.mhclelystad.nl/](https://www.mhclelystad.nl/)
