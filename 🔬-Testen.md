@@ -34,7 +34,7 @@ Ik heb mijn website voor b-RAIN aan Mees gepresenteerd, daarbij heb verteld hoe 
 
 ### Belangrijkste bevindingen 
 * De images hebben geen alt tekst
-  * <img alt="tekst over de afbeelding">
+  * `<img alt="tekst over de afbeelding">`
 * De links hebben geen herkenbare naam
   * Dit zou ik oplossen door de linkjes een naam te geven die daarbij hoor en geen lees meer bv te gebruiken.
 * Select elementen hebben geen gekoppelde label
