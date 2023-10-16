@@ -33,3 +33,10 @@ Ik heb mijn website voor b-RAIN aan Mees gepresenteerd, daarbij heb verteld hoe 
 [https://www.mhclelystad.nl/](https://www.mhclelystad.nl/)
 
 ### Belangrijkste bevindingen 
+* De images hebben geen alt tekst
+* De links hebben geen herkenbare naam
+* Select elementen hebben geen gekoppelde label
+
+* Contrastverhouding is niet voldoende
+
+<img width="500" alt="image" src="https://github.com/Lmikkers/the-client-website/assets/94455811/0aa46e3b-8b6d-40f4-a19e-f1f5259576ac">
