@@ -36,6 +36,7 @@ Ik heb mijn website voor b-RAIN aan Mees gepresenteerd, daarbij heb verteld hoe 
 * De images hebben geen alt tekst
 * De links hebben geen herkenbare naam
 * Select elementen hebben geen gekoppelde label
+* De Headers zijn niet in aflopende volgorde
 
 * Contrastverhouding is niet voldoende
 
