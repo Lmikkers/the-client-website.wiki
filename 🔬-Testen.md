@@ -27,12 +27,14 @@ Ik heb mijn website voor b-RAIN aan Mees gepresenteerd, daarbij heb verteld hoe 
 
 ***
 
-## Lighthouse test
+## All Human - WCAG Audit
+
+### Lighthouse test
 <img width="750" alt="Scherm­afbeelding 2023-10-16 om 11 49 39" src="https://github.com/Lmikkers/the-client-website/assets/94455811/d98dcbff-fc4a-4111-a78d-0871ae3cce1c">
 
 [https://www.mhclelystad.nl/](https://www.mhclelystad.nl/)
 
-### Belangrijkste bevindingen 
+**Belangrijkste bevindingen **
 * De images hebben geen alt tekst
   * `<img alt="tekst over de afbeelding">`
 * De links hebben geen herkenbare naam
@@ -47,8 +49,8 @@ Ik heb mijn website voor b-RAIN aan Mees gepresenteerd, daarbij heb verteld hoe 
 
 <img width="500" alt="image" src="https://github.com/Lmikkers/the-client-website/assets/94455811/0aa46e3b-8b6d-40f4-a19e-f1f5259576ac">
 
-## Hand test
-### Keyboard
+### Hand test
+**Keyboard**
 Ik heb door de website met de hand gelopen, tabs door de pagina. Het werk alleen niet soepel, omdat er een slider in zit waardoor je daar eerst doorheen moet om verder te komen. En je ziet niet gelijk dat je het selecteert want het gaat dan met de automatische slider buiten beeld.
 
 <img width="500" alt="image" src="https://github.com/Lmikkers/the-client-website/assets/94455811/9ba7293b-0dc8-4807-94f2-d5401ea0b4e1">
