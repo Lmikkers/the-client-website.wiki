@@ -38,7 +38,7 @@ Ik heb mijn website voor b-RAIN aan Mees gepresenteerd, daarbij heb verteld hoe 
 * De links hebben geen herkenbare naam
   * Dit zou ik oplossen door de linkjes een naam te geven die daarbij hoor en geen lees meer bv te gebruiken.
 * Select elementen hebben geen gekoppelde label
-  * Dit gaat in dit geval over de formulieren <form>, deze zou ik dan een `name=""` geven.
+  * Dit gaat in dit geval over de formulieren `<form>`, deze zou ik dan een `<form name="">` geven.
 * De Headers zijn niet in aflopende volgorde
   * Dit zou ik oplossen door ze op goeie volgorde neer te zetten: h1, h2, h3, h4, h5
 
