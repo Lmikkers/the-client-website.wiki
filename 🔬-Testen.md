@@ -34,11 +34,16 @@ Ik heb mijn website voor b-RAIN aan Mees gepresenteerd, daarbij heb verteld hoe 
 
 ### Belangrijkste bevindingen 
 * De images hebben geen alt tekst
+  * <img alt="tekst over de afbeelding">
 * De links hebben geen herkenbare naam
+  * Dit zou ik oplossen door de linkjes een naam te geven die daarbij hoor en geen lees meer bv te gebruiken.
 * Select elementen hebben geen gekoppelde label
+  * Dit gaat in dit geval over de formulieren <form>, deze zou ik dan een name="" geven.
 * De Headers zijn niet in aflopende volgorde
+  * Dit zou ik oplossen door ze op goeie volgorde neer te zetten: h1, h2, h3, h4, h5
 
 * Contrastverhouding is niet voldoende
+  * Zie afbeelding hieronder, daar zie je een voorbeeld van het contrast dat het niet goed te lezen is. Je zou hier bijvoorbeeld de tekst kleur zwart kunnen maken of de rode kleur donkerder maken, zodat het contrast hoger wordt. Dit zou je dan later ook bij element inspecteren kunnen checken of het contrast voldoende is.
 
 <img width="500" alt="image" src="https://github.com/Lmikkers/the-client-website/assets/94455811/0aa46e3b-8b6d-40f4-a19e-f1f5259576ac">
 
