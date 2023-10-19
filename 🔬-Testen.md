@@ -67,12 +67,16 @@ Ik ben met de screenreader van apple (voice over) er door heen gegaan, dit zijn 
 
 ### Interactive elements en headings and landmarks
 **Interactive elements**
+
 Ik heb de site doorgelopen op de interactieve elementen, zoals buttons en links. Hierbij heb ik gekeken naar of de buttons en links zich onderscheiden en daardoor opvallen. 
 * De linkjes en buttons vallen op
 
 Daarna heb ik gekeken naar focus en de hover state, of dit ook opvalt. Ze veranderen allemaal behalve de socialmedia buttons, die krijgen wel een `:hover{ cursor:pointer}` maar veranderd verder niet van kleur, zie foto hieronder.
 
+
 <img width="500" alt="image" src="https://github.com/Lmikkers/the-client-website/assets/94455811/171c1707-ff8a-47d9-81e6-e0006fbb8c0f">
 
+
 **headings and landmarks**
+
 De headings hebben allemaal een span, voorbeeld: `<h1 class="text-align-center"><span style="font-weight: bold; color: rgb(255, 255, 255);">MHC Lelystad</span></h1>` met een inline style, dit is geen goeie manier, dit kun je beter via style.css doen. Verder staan ze ook niet op chronologische volgorde, dit kan ook veranderd worden. Zo kunnen ze de pagina beter lezen bv met een screenreader.
