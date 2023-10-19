@@ -66,4 +66,10 @@ Ik ben met de screenreader van apple (voice over) er door heen gegaan, dit zijn 
 * De slider op de pagina, daardoor loopt de screenreader een beetje vast hij herhaald hem steeds waardoor je niet vanzelf naar beneden gaat,
 
 ### Interactive elements en headings and landmarks
-Komt er nog
+**Interactive elements**
+Ik heb de site doorgelopen op de interactieve elementen, zoals buttons en links. Hierbij heb ik gekeken naar of de buttons en links zich onderscheiden en daardoor opvallen. 
+* De linkjes en buttons vallen op
+
+Daarna heb ik gekeken naar focus en de hover state, of dit ook opvalt. Ze veranderen allemaal behalve de socialmedia buttons, die krijgen wel een `:hover{ cursor:pointer}` maar veranderd verder niet van kleur, zie foto hieronder.
+<img width="500" alt="image" src="https://github.com/Lmikkers/the-client-website/assets/94455811/171c1707-ff8a-47d9-81e6-e0006fbb8c0f">
+
