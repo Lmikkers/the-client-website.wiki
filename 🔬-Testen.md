@@ -79,4 +79,5 @@ Daarna heb ik gekeken naar focus en de hover state, of dit ook opvalt. Ze verand
 
 **headings and landmarks**
 
-De headings hebben allemaal een span, voorbeeld: `<h1 class="text-align-center"><span style="font-weight: bold; color: rgb(255, 255, 255);">MHC Lelystad</span></h1>` met een inline style, dit is geen goeie manier, dit kun je beter via style.css doen. Verder staan ze ook niet op chronologische volgorde, dit kan ook veranderd worden. Zo kunnen ze de pagina beter lezen bv met een screenreader.
+**De headings** hebben allemaal een span, voorbeeld: `<h1 class="text-align-center"><span style="font-weight: bold; color: rgb(255, 255, 255);">MHC Lelystad</span></h1>` met een inline style, dit is geen goeie manier, dit kun je beter via style.css doen. Verder staan ze ook niet op chronologische volgorde, dit kan ook veranderd worden. Zo kunnen ze de pagina beter lezen bv met een screenreader.
+De website maakt geen gebruik van landmarks, zoals header, main en footer. Maar gebruikt divs. Als de website de divs vervangt door landmarks, kan een screenreader springen naar landmark.
