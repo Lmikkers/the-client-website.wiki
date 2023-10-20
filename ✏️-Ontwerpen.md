@@ -52,6 +52,7 @@ Foto's erin zetten van schets slider
 
 
 **Foto's van schetsen slider komen hier**
+
 <img width="500" alt="Scherm­afbeelding 2023-10-20 om 09 26 09" src="https://github.com/Lmikkers/the-client-website/assets/94455811/8dfefd5c-b00e-46c8-81c0-a5664fda3667">
 
 <img width="500" src="https://github.com/Lmikkers/the-client-website/assets/94455811/ee17318b-d1c3-4c26-8875-fa1cfbed09cc">
