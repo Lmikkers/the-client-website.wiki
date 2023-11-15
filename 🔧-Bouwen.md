@@ -128,6 +128,8 @@ header h2 {
 
 ### MAIN
 Hieronder ga ik het stukje "wat is bRAIN" toelichten. 
+Voor het eerste stukje met "wat is b-RAIN" heb ik een container om de article gedaan zodat er wat wit ruimte zit aan de zijdes, deze class kan opnieuw gebruikt worden, dit geld ook voor de andere classen hierop zoals: "contentBlock" en "imagesBlock".
+Daaronder heb ik gebruik gemaakt van `display: flex;` en `display: grid;` om de blokken en afbeeldingen mooi uit te lijnen, zie code hieronder.
 
 <img width="750" alt="image" src="https://github.com/Lmikkers/the-client-website/assets/94455811/76e8ba4a-b91f-4e78-8fca-98c104b46ddc">
 
@@ -173,21 +175,20 @@ Hieronder ga ik het stukje "wat is bRAIN" toelichten.
 main section {
     padding: 8rem 0 4rem;
     display: flex;
-    /* justify-content: center;
-    align-items: center; */
-    flex-direction: column;
+    flex-direction: column; /* zodat de items onder elkaar gaan staan */
     margin: 0 auto;
 }
-main section:nth-child(even) {
+main section:nth-child(even) { /* alle even sections krijgen een lichtgrijze achtergrond */
     background-color: var(--lg-bg);
 }
-main section .container {
+main section .container { /* container als die erom heen zit l r wit ruimte en in midden door margin 0 auto */
     width: 80%;
     margin: 0 auto;
 }
 main section .btn {
     font-size: 1em;
 }
+
 section h2 {
     color: var(--spat);
 }
@@ -200,7 +201,7 @@ section h2 {
     margin-top: 1em;
 }
 
-.imagesBlock {
+.imagesBlock { /* krijgt een grid, waardoor 3 blokken naast elkaar komen */
     margin-top: 4em;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -209,7 +210,7 @@ section h2 {
 }
 .imagesBlock article {
     width: 100%;
-    min-height: 50vmin;
+    min-height: 50vmin; /* minimale hoogte viewport 50 */
 
     display: flex;
     justify-content: center;
@@ -218,6 +219,28 @@ section h2 {
 }
 .imagesBlock article img {
     margin-bottom: 1em;
+}
+
+```
+
+Responsive stukje:
+Wanneer je op mobiel zit heb ik dat de grids naar 1 gaan en dat de contentBlock naar 100% gaat, zodat dit op mobiel beter te lezen is.
+
+```
+
+/* MOBIEL */
+@media only screen and (max-width: 600px) {
+    .contentBlock {
+        width: 100%;
+    }
+
+    .imagesBlock,
+    .problemSolving,
+    .whyBrain article,
+    .formWater,
+    .formGrid {
+        grid-template-columns: 1fr;
+    }
 }
 
 ```
