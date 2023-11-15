@@ -3,20 +3,11 @@ Stukje code + uitleg en foto van het resultaat
 
 ## Stuk code b-RAIN landingspagina
 
-Hieronder zie je een screenshot van een stukje van de landingspagina, daaronder zie je de code.
-
-<img width="500" alt="Scherm­afbeelding 2023-10-13 om 00 40 10" src="https://github.com/Lmikkers/the-client-website/assets/94455811/874c835c-6bc1-40aa-90b5-8840bd6d88c6">
-
-
-
-<img width="500" alt="Scherm­afbeelding 2023-10-13 om 00 41 46" src="https://github.com/Lmikkers/the-client-website/assets/94455811/ede55568-9968-4694-b679-b5f0b76ab75b">
-
-
-
-> het lukte me niet om het als code toe te voegen
-
 
 ### HEADER
+<img width="750" alt="image" src="https://github.com/Lmikkers/the-client-website/assets/94455811/0fa43f35-1fc1-47cb-a46f-81ce30da9801">
+
+
 **HMTL**
 
 ```
@@ -85,6 +76,52 @@ header h2 {
     height: 24vw;
 }
 /* END HEADER */
+
+
+/* MENU STYLE */
+.menu{
+    position: fixed; /* hierdoor blijft het menu altijd bovenaan staan */
+    width: 100vw;
+    height: 4rem;
+    
+    display: flex;
+    /* justify-content: space-between; */
+    justify-content: space-around;
+    align-items: center;
+    
+    background: white;
+    box-shadow: -1px 0 4px rgba(14, 55, 63, 0.15);
+}
+.menu ul {
+    display: flex;
+    list-style: none;
+}
+.menu ul li a {
+    text-decoration: none;
+    padding: 1rem 1.5rem;
+    color: var(--spat);
+    transition: all 0.3s ease;
+    font-size: 1.25em;
+}
+.menu a:hover {
+    color: var(--green);
+}
+.navContainer {
+    display: flex;
+    justify-content: space-between; /* zodat er ruimte tussen komt dus links logo helemaal rechts de menu kopjes */
+    align-items: center;
+    height: 80px;
+    z-index: 1;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 1.5em;
+}
+.logo {
+    width: 3rem;
+    height: 3rem;
+    background: var(--spat);
+}
+/* END MENU STYLE */
 
 
 ```
