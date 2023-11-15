@@ -127,3 +127,6 @@ header h2 {
 
 
 ### MAIN
+Hier ga ik het stukje "waarom bRAIN" toelichten
+
+<img width="750" alt="image" src="https://github.com/Lmikkers/the-client-website/assets/94455811/76e8ba4a-b91f-4e78-8fca-98c104b46ddc">
