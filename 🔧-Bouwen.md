@@ -127,6 +127,97 @@ header h2 {
 
 
 ### MAIN
-Hier ga ik het stukje "waarom bRAIN" toelichten
+Hieronder ga ik het stukje "wat is bRAIN" toelichten. 
 
 <img width="750" alt="image" src="https://github.com/Lmikkers/the-client-website/assets/94455811/76e8ba4a-b91f-4e78-8fca-98c104b46ddc">
+
+
+```
+
+<section id="waarom">
+            <div class="container">
+                <article class="contentBlock">
+                    <h2>Wat is b-RAIN?</h2>
+                    
+                    <p>b-RAIN is de manier om zo optimaal mogelijk om te gaan met de neerslag rondom je huis. Met slimme technologie, gebaseerd op weersvoorspellingen, regelt ons product automatisch de hoeveelheid water in de regenton, zodat je altijd het meeste uit je waterreservoir haalt zonder er tijd aan kwijt te zijn.</p>
+                    <p>Als de regenton vol zit en er is een hevige bui voorspeld, dan leegt de ton zich automatisch om de piekbui op te vangen.</p>
+                    <p>Als er droogte voorspeld is, houdt de regenton zoveel mogelijk water vast. Dit water kan je op een optimaal moment inzetten, zoals het beregenen van groen of het wassen van je auto.</p>
+                    <p>De b-RAIN app communiceert met onze slimme kraan en geeft je inzicht in hoeveel water er al bespaard is, wat de neerslagverwachting is en wanneer je je tuin het beste water kan geven.</p>
+                    
+                    <a href="#">Lees meer ></a>
+                </article>
+                <div class="imagesBlock">
+                    <article class="image">
+                        <img src="./assets/iconSpatwater.png" alt="">
+                        <h3>Subtitle</h3>
+                    </article>
+
+                    <article class="image">
+                        <img src="./assets/iconSpatwater.png" alt="">
+                        <h3>Subtitle</h3>
+                    </article>
+
+                    <article class="image">
+                        <img src="./assets/iconSpatwater.png" alt="">
+                        <h3>Subtitle</h3>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+```
+
+
+```
+
+main section {
+    padding: 8rem 0 4rem;
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
+    flex-direction: column;
+    margin: 0 auto;
+}
+main section:nth-child(even) {
+    background-color: var(--lg-bg);
+}
+main section .container {
+    width: 80%;
+    margin: 0 auto;
+}
+main section .btn {
+    font-size: 1em;
+}
+section h2 {
+    color: var(--spat);
+}
+
+.contentBlock {
+    margin: 0 auto;
+    width: 50%;
+}
+.contentBlock a {
+    margin-top: 1em;
+}
+
+.imagesBlock {
+    margin-top: 4em;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr ;
+    grid-gap: 4em;
+}
+.imagesBlock article {
+    width: 100%;
+    min-height: 50vmin;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.imagesBlock article img {
+    margin-bottom: 1em;
+}
+
+```
