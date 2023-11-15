@@ -1,10 +1,9 @@
-## Deeltaak layout CSS
-Stukje code + uitleg en foto van het resultaat
-
-## Stuk code b-RAIN landingspagina
-
+## b-RAIN Website
+Ik heb de website gemaakt door gebruik te maken van een opbouw met een header, main en footer. Hieronder zal ik een paar stukjes van de code toelichten.
 
 ### HEADER
+De header heb ik vooral opgebouwd in blokken, door gebruik te maken van display flex op de section en dan column, zodat het mooi onder elkaar komt te staan. Dit zie je ook voor het menu, die heeft wel een andere position, namelijk `postion: fixed` , zodat het menu altijd bovenaan blijft. Ik heb met `display: flex; justify-content: space-between; align-items: center;` ervoor gezorgd dat tussen de 2 blokken (logo en menu-items) ruimte komt, zodat het logo helemaal links staat en de menu-items helemaal rechts staan.
+
 <img width="750" alt="image" src="https://github.com/Lmikkers/the-client-website/assets/94455811/0fa43f35-1fc1-47cb-a46f-81ce30da9801">
 
 
@@ -125,3 +124,6 @@ header h2 {
 
 
 ```
+
+
+### MAIN
