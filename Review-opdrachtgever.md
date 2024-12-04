@@ -9,7 +9,7 @@ Eenmaal ontvangen bij het bedrijf Spatwater, is ons groepje individu gaan presen
 <img width="500" src="https://github.com/Lmikkers/the-client-website/assets/94455811/56ae2a44-e7fe-4251-95ea-f5fdcb9ceb0a">
 
 
-**Feedback van Mees:**
+### Feedback van Mees:
 - Minder tekst meer afbeeldingen en iconen
 - Header: Slider met links probleem en rechts oplossing
    - Probleem: laten zien wateroverlast, riool overstroomt en watervervuiling
@@ -17,7 +17,7 @@ Eenmaal ontvangen bij het bedrijf Spatwater, is ons groepje individu gaan presen
 - Met de 4 cirkels, idee om daarmee kort met een icoontje de doelen van b-RAIN neer te zetten
 
 
-**Waar ik mee verder ga de komende 3 weken:**
+### Waar ik mee verder ga de komende 3 weken:
 - Met het maken van de header slider
 - Responsive maken van de website
 - Mobiel menu 
